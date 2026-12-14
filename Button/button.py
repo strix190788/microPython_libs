@@ -80,13 +80,13 @@ class Button:
                   self.last_steady_state == 1):
                 self.count += 1
 
-    def wait_press():
+    def wait_press(self):
         while 1:
             self.loop()
             if self.is_pressed():
                 break
             
-    def wait_release():
+    def wait_release(self):
         while 1:
             self.loop()
             if self.is_released():
